@@ -115,7 +115,7 @@ class PostprocessConfig:
     gradient_ratio: float = 0.10
     normal_step: float = 1.0
     ridge_support_radius: int = 8
-    min_keep_ratio: float = 0.999
+    min_keep_ratio: float = 0.8
     group_max_gap: int = 20
 
     first_dbscan_eps: float = 10.0
@@ -596,7 +596,7 @@ def preserve_most_points_around_ridges(
     candidate_mask: np.ndarray,
     ridge_core_mask: np.ndarray,
     support_radius: int = 8,
-    min_keep_ratio: float = 0.999,
+    min_keep_ratio: float = 0.8,
 ) -> tuple[np.ndarray, dict[str, Any]]:
     """Apply the notebook's deliberately weak ridge-support constraint."""
 
